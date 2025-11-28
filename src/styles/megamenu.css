@@ -1,0 +1,75 @@
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 520px;
+  padding-top: 12px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all .25s ease;
+  pointer-events: none;
+  z-index: 100;
+}
+
+.mega-menu.open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.mega-menu-inner {
+  background: white;
+  border-radius: 12px;
+  padding: 28px 32px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+
+/* SECTION */
+.mega-section {
+  margin-bottom: 32px;
+}
+
+.mega-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6B7280;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+/* GRID */
+.mega-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 40px;
+}
+
+/* ITEM */
+.mega-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #374151;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all .25s ease;
+}
+
+.mega-item:hover {
+  transform: translateX(4px);
+  color: #111827;
+}
+
+.mega-item svg {
+  color: #7A0CF5;
+}
+
+/* DIVIDER */
+.mega-divider {
+  height: 1px;
+  background: #E5E7EB;
+  margin-top: 24px;
+}
